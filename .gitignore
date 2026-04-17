@@ -1,0 +1,74 @@
+```
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Distribution / packaging
+*.tar.gz
+*.whl
+*.egg-info/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Transpiled JavaScript
+*.js.map
+*.jsx.map
+*.ts.map
+*.tsx.map
+
+# Source Maps
+*.map
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Vite specific
+!.vite/
+vite.config.ts.timestamp-*
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+```
